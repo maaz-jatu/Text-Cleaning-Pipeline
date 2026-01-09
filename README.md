@@ -30,7 +30,8 @@ Due to licensing and repository size considerations, users should download the d
 ## Tools Used
 - Python
 - NLTK
-
-## This is only for educational purpose student or any user should not copy the project, It should run it in the student/user env
 - Pandas
 - Matplotlib
+
+## This is only for educational purpose student or any user should not copy the project, It should run it in the student/user env
+
