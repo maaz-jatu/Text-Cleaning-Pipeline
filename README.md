@@ -33,5 +33,10 @@ Due to licensing and repository size considerations, users should download the d
 - Pandas
 - Matplotlib
 
+## Research Paper
+
+The complete research paper describing the design, methodology, and analysis of the text cleaning pipeline is available in the `paper/` directory.
+
+
 ## This is only for educational purpose student or any user should not copy the project, It should run it in the student/user env
 
